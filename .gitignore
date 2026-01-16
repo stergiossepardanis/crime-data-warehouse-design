@@ -1,0 +1,12 @@
+# SQL Server local database files
+*.mdf
+*.ldf
+*.bak
+
+# Large data files
+*.csv
+*.xlsx
+
+# OS files
+.DS_Store
+Thumbs.db
